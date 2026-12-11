@@ -29,7 +29,7 @@ Toda estrutura mecânica foi modelada e desenvolvida utilizando o software Inven
 
 A fabricação das peças foram feitas nas impressoras 3D da Bambu Lab do modelo P1S utilizando filemanto PLA.
 
-MAIS DETALHES EM ANDAMENTO....🚧🚧🚧
+![Estrutura do manipulador](mecanica/image/manipulador_montado.png)
 
 ## ⚠️Observações:
 - A tensão de operação dos Servos LX-15D está entre 6v - 8.4v. Valores menores impediram o funcionamento e valores maiores danificaram o componente.
