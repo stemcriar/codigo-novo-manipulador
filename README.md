@@ -31,8 +31,6 @@ A fabricação das peças foram feitas nas impressoras 3D da Bambu Lab do modelo
 
 ![Estrutura do manipulador](mecanica/image/manipulador_montado.png)
 
-MAIS DETALHES EM ANDAMENTO....🚧🚧🚧
-
 ## ⚠️Observações:
 - A tensão de operação dos Servos LX-15D está entre 6v - 8.4v. Valores menores impediram o funcionamento e valores maiores danificaram o componente.
 - O ESP32 não controla os servos diretamente; ele se comunica com a placa Serial Bus Servo Controller por meio de uma interface serial UART. Portanto, a interface UART utilizada para a comunicação com a placa **não deve ser compartilhada com o Monitor Serial**, sendo recomendável utilizar interfaces seriais distintas para cada finalidade.
